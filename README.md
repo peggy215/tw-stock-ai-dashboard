@@ -1,0 +1,1 @@
+Upload to GitHub, import to Vercel, Deploy.
